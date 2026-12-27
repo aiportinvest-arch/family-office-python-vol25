@@ -1,0 +1,8 @@
+기본 입력      : 계산함
+salary 추가    : UNKNOWN(되묻기) ['근로·기타 소득']
+children 추가  : UNKNOWN(되묻기) ['부양가족']
+pet 추가       : 계산함 + INPUT_IGNORED ['household.pet']
+salary 와 pet  : UNKNOWN(되묻기) ['근로·기타 소득']
+오류 문장 '항목 a1 금액이 음수' -> CONTRADICTORY_INPUT
+오류 문장 '유동 자산이 없음' -> MISSING_INPUT
+오류 문장 '시나리오 이름이 틀림' -> RULE_GAP

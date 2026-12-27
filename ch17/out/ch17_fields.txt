@@ -1,0 +1,9 @@
+Member: 칸 6개, 식별 칸 없음, 자유 글 칸 없음
+Item: 칸 19개, 식별 칸 없음, 자유 글 칸 ['note']
+Member 칸: member_id, birth_year, birth_date, residence_country, citizenship, tax_residency
+계산 요청 맨 위에 name: 거절 (unknown_field)
+장부 맨 위에 phone: 거절 (unknown_field)
+구성원 안에 name: 통과
+서술 요청에 email: 거절 (unknown_field)
+8001자 서술: 거절 (string_too_long)
+첨부 kind=document: 거절 (bad_attachment)

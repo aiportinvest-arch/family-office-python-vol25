@@ -1,0 +1,11 @@
+기본 입력        : 기준 월 2,606.80
+salary 추가      : UNKNOWN RULE_GAP <- 입력가드: 근로·기타 소득
+pet 추가         : 기준 월 2,606.80 무시 ['household.pet']
+예금을 음수로    : UNKNOWN CONTRADICTORY_INPUT <- 항목 cash 금액이 음수
+예금을 비유동으로: UNKNOWN MISSING_INPUT <- 유동 자산이 없음
+출생연도 지움    : UNKNOWN MISSING_INPUT <- low·high 둘 다 계산 불가
+낮음 가정 지움   : UNKNOWN MISSING_INPUT <- 시나리오 이름 집합이 정확히 {low, base, high} 가 아님
+주 소득세 키 넣음: UNKNOWN RULE_GAP <- 입력가드: 주 소득세
+집 40만 추가, 오르내림 빈칸: 기준 월 2,606.80
+   붙은 표시: ['ASSUMPTION_ILLIQUID_FLAT_REAL', 'ASSUMPTION_NET_WORTH_REFERENCE_ONLY']
+가드 반환: 되묻기 ['근로·기타 소득'] / 형식 오류 [] / 무시 ['household.pet']

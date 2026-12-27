@@ -1,0 +1,9 @@
+'실시간 30일' -> 'Live 30 days' (같음)
+'필수 입력 누락: death_date' -> 'Required inputs missing: death_date' (같음)
+'a.present 는 true|false' -> 'a.present must be true or false' (같음)
+'death_date 없음' -> 'death_date is required' (같음)
+'새로 추가한 안내 문장입니다' -> None (같음)
+대조: 5/5 같음
+엔진 표: 문장 104개, 정규식 40개
+좁은 것 먼저: Required inputs missing: death_date 없음
+넓은 것 먼저: 필수 입력 누락: death_date is required

@@ -1,0 +1,13 @@
+표준 가정 끔: MISSING_INPUT ['debts_funeral_krw']
+표준 가정 켬: 채움 ['report_months', 'debts_funeral_krw']
+  함께 실린 가정 ['law_as_of', 'ASSUMPTION_KR_ESTATE_SURCHARGE_DENOMINATOR_ESTATE_PLUS_HEIR_GIFTS']
+  납부 86,330,000원 · 하한값 True
+일치  화면 입력: 67,900,000원 · 미반영 7줄
+일치  외국세 3,000만: 50,925,000원 · 미반영 6줄
+외국세만 입력: MISSING_INPUT ['foreign_estate_tax_krw', 'foreign_taxable_base_krw']
+
+레지스트리 assumptions-1018-1 · 표준 가정 3 개
+값을 만들지 않는 것: 공시가격 현실화율, 평균 보유기간, 취득가 추정, 필요경비·채무·가족 구성의 평균값
+
+장례비 칸이 비어 있음: 채움 2칸 · 납부 86,330,000원
+장례비 0원을 보냄: 채움 1칸 · 납부 87,300,000원

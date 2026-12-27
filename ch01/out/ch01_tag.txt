@@ -1,0 +1,10 @@
+키 순서만 다른 두 dict 의 해시 같음: True
+처음 규칙 묶음 해시  : 380a7f348745192f
+문구 하나 바꾼 뒤    : 4b5482d712813af4
+다시 되돌린 뒤       : 380a7f348745192f
+빠진 칸: 없음 -> verified
+빠진 칸: test_case_ids -> partly
+빠진 칸: reviewer -> partly
+빠진 칸: source_urls -> partly
+아무것도 없음 -> unverified
+검토자와 시험만 있음 -> unverified

@@ -1,0 +1,13 @@
+소유자별 합산 일치 · 가구 순자산(억 원) 21.0
+가정 코드: ['ASSUMPTION_ASSET_VALUES_AS_INPUT']
+공동 소유: ['ASSUMPTION_JOINT_OWNER_EQUAL_SPLIT']
+소유자 빈칸: MISSING_INPUT ('assets[0].owner',)
+구성원 1명의 공동 소유: CONFLICT
+
+가구 묶음에서 끌어낸 값:
+  spouse_alive = True
+  child_count = 2
+  gross_estate_krw = 20억 원
+  debts_funeral_krw = 1억 원
+  decedent_resident_kr = True
+상속세 67900000 원 · 부분 결과 False

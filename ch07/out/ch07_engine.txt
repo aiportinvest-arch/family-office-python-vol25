@@ -1,0 +1,16 @@
+④ 표 아홉 줄이 월 단위 재구현과 일치: [1760.42, 1885.42, 2013.89]
+청구 달 2038-07 감액 59 개월
+지출 계산 62세 청구: 연금 21,000/년, 빌리지 않는 월 지출 2,100.86
+지출 계산 67세 청구: 연금 30,000/년, 빌리지 않는 월 지출 2,606.80
+지출 계산 70세 청구: 연금 37,200/년, 빌리지 않는 월 지출 1,501.63
+과세되는 SS 네 경우 일치
+MISSING_INPUT    -> MISSING_INPUT        user
+AMBIGUOUS_INPUT  -> AMBIGUOUS_INPUT      user
+CONFLICT         -> CONTRADICTORY_INPUT  user
+OUT_OF_SCOPE     -> OUT_OF_SCOPE         engine
+NOT_IMPLEMENTED  -> RULE_GAP             engine
+RULE_UNVERIFIED  -> STALE_RULE_BUNDLE    engine
+US.SS.EARLY_REDUCTION            partly
+US.TAX.SS_TAXATION               unverified
+KR.NPS.DEFERRAL                  partly
+CORE.CASHFLOW.SPENDING_RANGE.v1  unverified

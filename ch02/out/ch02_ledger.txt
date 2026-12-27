@@ -1,0 +1,17 @@
+확인 전(빈 칸 있음): error 3, warn 3, 계산 가능 False
+    a1:L010, p1:L008, p1:L010, a2:L001, a2:L002, a2:L010
+값은 참, 확인 전  : error 0, warn 2, 계산 가능 True
+    a1:L010, p1:L010
+칸마다 확인한 뒤  : error 0, warn 0, 계산 가능 True
+    걸린 검사 없음
+
+voice 0.84 -> 비우고 되묻기
+voice 0.85 -> 값 유지
+voice 0.89 -> 값 유지
+voice 0.9 -> 값 유지
+voice None -> 비우고 되묻기
+document 0.84 -> 비우고 되묻기
+document 0.85 -> 비우고 되묻기
+document 0.89 -> 비우고 되묻기
+document 0.9 -> 값 유지
+document None -> 비우고 되묻기

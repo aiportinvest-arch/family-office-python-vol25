@@ -1,0 +1,7 @@
+buffer    선 종류 data,explain 켜진 유형 deposits, tbills
+return    선 종류 data     켜진 유형 notes_bonds, tips, funds_etfs
+drawdown  선 종류 data     켜진 유형 notes_bonds, funds_etfs
+spending  선 종류 data     켜진 유형 tips
+income    선 종류 explain  켜진 유형 income_annuity
+health    선 종류 explain  켜진 유형 medigap, ltc
+선 11개, 그중 공개 수치 있음 7개

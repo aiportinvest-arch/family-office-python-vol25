@@ -1,0 +1,11 @@
+True  묶음 10개, 기준 단계 4개, 월 2,606.80
+full  묶음 10개, 기준 단계 4개, 월 2,606.80
+summary 와 full 의 단계가 같은가: True
+1 spend.asset_after_tax    식   13자 -> 85,000.00
+2 spend.no_borrow_binding  판단 단계(식 없음) -> 29
+3 spend.no_borrow_value    식 1328자 -> 31,281.61
+4 spend.monthly_nb         식   14자 -> 2,606.80
+닫힌 식(5장 스크립트): 2,606.80
+{'lang': 'en'} -> 받음
+{'lang': 'ko', 'screen': 'mobile'} -> 거절 unknown_field
+{'include_derivation': 'all'} -> 거절 bad_value

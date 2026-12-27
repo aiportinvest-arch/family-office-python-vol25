@@ -1,0 +1,10 @@
+canonical 같음: True {"a":"가","b":2}
+가상 규칙 1개 해시: bd93dd31c567aec7 / 다시 쓴 코드: bd93dd31c567aec7
+엔진 버전: 1.14.1
+등록 규칙 수: 135
+관할별: {'KR': 65, 'US': 43, 'XB': 1, 'XX': 26}
+상태별: {'partly': 60, 'unverified': 75}
+규칙 묶음 해시: 8d1f00099fa6f8d1
+없는 규칙 ID: RULE_GAP / 값이 모름인가: True
+100 + Unknown -> TypeError: UNKNOWN 은 숫자로 쓸 수 없음
+bool(Unknown) -> False

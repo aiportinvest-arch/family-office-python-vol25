@@ -1,0 +1,14 @@
+include_derivation  granularity  결과
+None                None         꺼짐
+True                None         summary
+full                None         full
+True                full         full
+full                summary      오류(충돌)
+yes                 None         오류(형식)
+
+1단계 A(1-tau) = 85,000달러
+2단계 지출을 묶는 해 = 29번째 (만 94세)
+3단계 연 지출 = 31,281.61달러
+4단계 월 지출 = 2,606.80달러
+"__import__('os')" -> ValueError: 허용하지 않는 요소: Call
+'A * (1 - tau)' -> KeyError: 'tau'

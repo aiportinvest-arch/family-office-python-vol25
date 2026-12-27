@@ -1,0 +1,11 @@
+선택 동의 False: 파일 종류 ['obs']
+  기록한 칸: day, fields, format_error, hour, lang, latency_ms, narr_len, narr_sha, postcheck, questions, sid, status, type
+  fields: [{'key': 'member.birth_year', 'ai': 'filled'}, {'key': 'cash.amount', 'ai': 'filled'}]
+  금액 100000000 이 파일에 있나: False
+선택 동의 True: 파일 종류 ['narr', 'obs']
+  기록한 칸: day, fields, format_error, hour, lang, latency_ms, narr_len, narr_sha, postcheck, questions, sid, status, type
+  fields: [{'key': 'member.birth_year', 'ai': 'filled'}, {'key': 'cash.amount', 'ai': 'filled'}]
+  보관 문장: 전화 [MASK:phone], 예금 1억 원
+  금액 100000000 이 파일에 있나: False
+사용 횟수 파일의 칸: ['date', 'household_runs'] 값: 2
+해시 16자리 복원: 1235번째 후보에서 '전화 010-0000-1234, 예금 1억 원'

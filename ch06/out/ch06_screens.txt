@@ -1,0 +1,8 @@
+불러오는 파일 수: 36 / 36
+PC 에만: ['pc_ko_1.js']
+쉬운 화면에만: ['ko_1.js']
+탭: 9 개, 같음
+<body data-sc="base"> / <body data-sc="base" class="mx">
+pc.css 의 body.mx 줄 19개, 그 가운데 감추기 7개
+ko_1.js: min-width 1024px 이면 pc_ko.html 로 옮김
+pc_ko_1.js: max-width 1023px 이면 ko.html 로 옮김
