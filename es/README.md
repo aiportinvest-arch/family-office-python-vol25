@@ -1,4 +1,4 @@
-# Family Office: ahorre y retire solo lo que respalda la evidencia — código de la edición en Python, tomo 25
+# Family Office: ahorre y retire solo lo que respalda la evidencia — código de la edición en Python, tomo 19
 
 Autor: Jason Lee. Los scripts de los experimentos del libro y sus resultados, por capítulo.
 
