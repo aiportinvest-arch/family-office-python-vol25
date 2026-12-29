@@ -1,0 +1,21 @@
+1) build
+wrote ai_facts_family.json 215 bytes
+wrote qa_family.json 725 bytes
+facts 1 · sections 0 · questions 1
+    exit code 0
+2) check as built
+same
+    exit code 0
+3) check after editing the output by hand
+differs: qa_family.json
+    exit code 1
+4) rebuild and check
+wrote ai_facts_family.json 215 bytes
+wrote qa_family.json 725 bytes
+facts 1 · sections 0 · questions 1
+    exit code 0
+same
+    exit code 0
+5) edit only the source and check
+differs: qa_family.json
+    exit code 1

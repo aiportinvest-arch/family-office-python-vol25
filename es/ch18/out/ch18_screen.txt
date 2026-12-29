@@ -1,0 +1,9 @@
+ko: tabla 0 líneas · __t(mi resultado) = (original coreano)
+    frase ausente = (original coreano)
+en: tabla 389 líneas · __t(mi resultado) = My result
+    frase ausente = (original coreano)
+es: tabla 389 líneas · __t(mi resultado) = Mi resultado
+    frase ausente = (original coreano)
+líneas extra con clave en inglés que lee la pantalla en español: 536
+comprobación de frase ausente: True
+claves solo en inglés: 0 · solo en español: 0

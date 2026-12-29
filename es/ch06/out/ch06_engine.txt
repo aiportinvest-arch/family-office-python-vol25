@@ -1,0 +1,11 @@
+True  10 grupos, pasos base 4, al mes 2,606.80
+full  10 grupos, pasos base 4, al mes 2,606.80
+¿Mismos pasos en summary y full?: True
+1 spend.asset_after_tax    fórmula   13 car. -> 85,000.00
+2 spend.no_borrow_binding  paso de decisión (sin fórmula) -> 29
+3 spend.no_borrow_value    fórmula 1328 car. -> 31,281.61
+4 spend.monthly_nb         fórmula   14 car. -> 2,606.80
+Fórmula cerrada (script del cap. 5): 2,606.80
+{'lang': 'es'} -> aceptada
+{'lang': 'es', 'screen': 'mobile'} -> rechazada unknown_field
+{'include_derivation': 'all'} -> rechazada bad_value

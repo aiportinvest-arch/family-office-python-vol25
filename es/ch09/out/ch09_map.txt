@@ -1,0 +1,7 @@
+buffer    líneas data,explain iluminan deposits, tbills
+return    líneas data         iluminan notes_bonds, tips, funds_etfs
+drawdown  líneas data         iluminan notes_bonds, funds_etfs
+spending  líneas data         iluminan tips
+income    líneas explain      iluminan income_annuity
+health    líneas explain      iluminan medigap, ltc
+11 líneas, 7 con cifras públicas

@@ -1,0 +1,8 @@
+entrada base   : calculado
+añadir salary  : UNKNOWN (preguntar) ['sueldo y otros ingresos']
+añadir children: UNKNOWN (preguntar) ['dependientes']
+añadir pet     : calculado + INPUT_IGNORED ['household.pet']
+salary y pet   : UNKNOWN (preguntar) ['sueldo y otros ingresos']
+frase de error 'la partida a1: importe es negativo' -> CONTRADICTORY_INPUT
+frase de error 'sin activo líquido' -> MISSING_INPUT
+frase de error 'nombre de escenario incorrecto' -> RULE_GAP

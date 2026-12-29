@@ -1,0 +1,9 @@
+low  target path end   160,574 | sustainable path end 0.00 | gap under 1 cent
+base target path end     3,999 | sustainable path end 0.00 | gap under 1 cent
+high target path end  -304,342 | sustainable path end 0.00 | gap under 1 cent
+Fingerprints match: True
+Untouched: []
+Content edited: [(1, 'HASH_MISMATCH')]
+Previous hash edited: [(2, 'PREV_MISMATCH'), (2, 'HASH_MISMATCH')]
+Forged and rehashed: []
+Core files calling hash/chain functions: ['ocio.py']

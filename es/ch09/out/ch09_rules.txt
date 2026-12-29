@@ -1,0 +1,9 @@
+prohibidas ['recomendar'] <- No hay clasificación ni recomendación.
+prohibidas [] <- Este es un tipo del que se habla a menudo.
+prohibidas ['suscríbase', 'haga por favor'] <- Suscríbase ahora
+prohibidas ['haga por favor'] <- Revise las condiciones del contrato
+
+Base 5.1% · caída 15.3%: rango ['M2'] otra ['K2'] referencia ['R1-X'] sin evaluar [] marca None
+Objetivo alto 27.2%: rango [] otra [] referencia [] sin evaluar [] marca OVER_RANGE
+Caída hasta 40%: rango ['M2', 'M3'] otra ['K2'] referencia ['R1-X'] sin evaluar [] marca None
+Caída 40% · cta. retiro: rango ['M2'] otra ['K2'] referencia [] sin evaluar ['R1-X'] marca None

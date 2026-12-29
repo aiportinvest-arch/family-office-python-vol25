@@ -1,0 +1,12 @@
+match  property tax 4 eok: KRW 172,000
+match  property tax 10 eok: KRW 1,170,000
+match  comprehensive tax 15 eok: KRW 300,000
+match  gains tax 15 eok: KRW 4,365,000
+match  gains tax 20 eok: KRW 25,685,000
+match  temporary 2 homes: KRW 18,666,400
+match  not temporary 2 homes: KRW 64,000,000
+
+sale in 2027: NOT_IMPLEMENTED
+sale on the anniversary: AMBIGUOUS_INPUT
+property tax for 2027: NOT_IMPLEMENTED
+gifted home, adjusted area: NOT_IMPLEMENTED

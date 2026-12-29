@@ -1,0 +1,13 @@
+cónyuge 10 eok: base 4.00 eok · impuesto 6,790 man · mínimo True
+cuotas legales: base 5.86 eok · impuesto 11,224 man · mínimo True
+financiero neto 9 eok: base 2.20 eok · impuesto 3,298 man · mínimo True
+declarado en el mes 7: base 4.00 eok · impuesto 7,000 man · mínimo True
+A=19 eok: base 5.86 eok · impuesto 11,224 man · mínimo False
+
+spouse: cuota 8.14 eok · impuesto prorrat. 0 man KRW
+c1: cuota 5.43 eok · impuesto prorrat. 5,612 man KRW
+c2: cuota 5.43 eok · impuesto prorrat. 5,612 man KRW
+
+donaciones previas en blanco: MISSING_INPUT ['prior_gifts', 'prior_gifts_none_confirmed']
+fallecimiento en 2025: NOT_IMPLEMENTED ['fecha de vigencia de la reforma']
+monto del cónyuge en blanco: MISSING_INPUT ['spouse_actual_inheritance_krw']

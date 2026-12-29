@@ -1,0 +1,14 @@
+[ejemplo de pantalla] predial KRW 172,000 · integral KRW 300,000
+[ejemplo de pantalla] ganancia KRW 4,365,000
+valor oficial  3 eok -> predial KRW      99,000
+valor oficial  4 eok -> predial KRW     172,000
+valor oficial  6 eok -> predial KRW     348,000
+valor oficial  9 eok -> predial KRW     787,500
+valor oficial 10 eok -> predial KRW   1,170,000
+valor oficial 15 eok -> predial KRW   2,070,000
+precio de venta 12 eok -> ganancia KRW            0
+precio de venta 13 eok -> ganancia KRW      588,462
+precio de venta 15 eok -> ganancia KRW    4,365,000
+precio de venta 20 eok -> ganancia KRW   25,685,000
+8 eok, 2a casa, zona regulada, 2 viviendas temporal: KRW 18,666,400
+8 eok, 2a casa, zona regulada, sin excepción: KRW 64,000,000

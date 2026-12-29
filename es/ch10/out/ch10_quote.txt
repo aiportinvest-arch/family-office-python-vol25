@@ -1,0 +1,17 @@
+E1 tasa de pago 6.60%
+E2 equilibrio (nominal) edad 86 · E3 valor presente 4% edad 94
+E4 a los 85: pagado 99,000 · VP 73,381
+E4 a los 90: pagado 132,000 · VP 89,696
+E4 a los 95: pagado 165,000 · VP 103,106
+E4 a los 100: pagado 198,000 · VP 114,127
+E9 beneficio total 219,000 · primas 60,000
+E10 prima anual 2,160
+
+Descuento 0%: E2 edad 86 · E3 edad 86
+Descuento 6%: E2 edad 86 · E3 no se alcanza
+Alza 3% anual · 4%: E2 edad 83 · E3 edad 88
+10 años ciertos · 4%: E2 no se alcanza · E3 no se alcanza
+
+abierto 2026-10-19: semanal Fuente al día / mensual Fuente al día / anual Fuente al día
+abierto 2026-11-02: semanal Desactualizado / mensual Fuente al día / anual Fuente al día
+abierto 2026-12-24: semanal Desactualizado / mensual Desactualizado / anual Fuente al día

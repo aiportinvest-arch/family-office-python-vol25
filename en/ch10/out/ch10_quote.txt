@@ -1,0 +1,17 @@
+E1 payout rate 6.60%
+E2 break-even (nominal) age 86 · E3 present value 4% age 94
+E4 by age 85: paid 99,000 · PV 73,381
+E4 by age 90: paid 132,000 · PV 89,696
+E4 by age 95: paid 165,000 · PV 103,106
+E4 by age 100: paid 198,000 · PV 114,127
+E9 benefit pool 219,000 · premiums 60,000
+E10 yearly premium 2,160
+
+Discount 0%: E2 age 86 · E3 age 86
+Discount 6%: E2 age 86 · E3 not reached
+3% yearly step-up · 4%: E2 age 83 · E3 age 88
+10 years certain · 4%: E2 not reached · E3 not reached
+
+opened 2026-10-19: weekly Source up to date / monthly Source up to date / yearly Source up to date
+opened 2026-11-02: weekly Out of date / monthly Source up to date / yearly Source up to date
+opened 2026-12-24: weekly Out of date / monthly Out of date / yearly Source up to date

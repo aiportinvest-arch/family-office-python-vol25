@@ -1,0 +1,13 @@
+per-owner totals match · household net worth (eok) 21.0
+assumption codes: ['ASSUMPTION_ASSET_VALUES_AS_INPUT']
+joint ownership: ['ASSUMPTION_JOINT_OWNER_EQUAL_SPLIT']
+blank owner: MISSING_INPUT ('assets[0].owner',)
+joint with 1 member: CONFLICT
+
+values derived from the household bundle:
+  spouse_alive = True
+  child_count = 2
+  gross_estate_krw = 20 eok
+  debts_funeral_krw = 1 eok
+  decedent_resident_kr = True
+estate tax KRW 67900000 · partial False

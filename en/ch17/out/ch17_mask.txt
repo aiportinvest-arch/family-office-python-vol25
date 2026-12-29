@@ -1,0 +1,14 @@
+[1] [MASK:name], phone [MASK:phone]
+    counts {'phone': 1, 'name': 1} · same as the rewrite
+[2] Mail [MASK:email], account [MASK:account]
+    counts {'email': 1, 'account': 1} · same as the rewrite
+[3] Resident ID [MASK:id_number], SSN [MASK:id_number]
+    counts {'id_number': 2} · same as the rewrite
+[4] Born 1962, deposits KRW 1,200,000,000, pension KRW 700,000 a month
+    counts none · same as the rewrite
+[5] I'm Gildong Hong. Deposits of KRW 100 million
+    counts none · same as the rewrite
+[6] Call me at oh one oh, then twelve thirty-four
+    counts none · same as the rewrite
+check: 6/6 same
+site rules: 22, kinds: 8

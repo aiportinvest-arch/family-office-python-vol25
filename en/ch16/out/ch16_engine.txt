@@ -1,0 +1,10 @@
+match  tax on a citizen's $4,000,000 estate: $0
+match  tax on a nonresident's $400,000: $108,800
+match  credit left (earlier taxable 0): $5,927,320
+match  credit left (earlier taxable 31,000): $5,918,400
+match  §121 excluded amount: $380,000
+
+History table: basic exclusion used $112,000 · credit left $5,918,400
+death in 2027: NOT_IMPLEMENTED
+status left blank: MISSING_INPUT
+gift in 2023: NOT_IMPLEMENTED

@@ -1,0 +1,11 @@
+ledger: 10-year sum 4,000 man · deduction left 3,000 man KRW
+match  1 eok adult: KRW 4,850,000
+match  1 eok minor: KRW 7,760,000
+match  1 eok generation skip: KRW 6,305,000
+match  1 eok filed late: KRW 5,000,000
+match  4 thousand man added to prior: KRW 1,940,000
+
+gift in 2025: NOT_IMPLEMENTED effective date of the amendmen
+prior gifts blank: MISSING_INPUT prior_gifts
+exactly 10 years before: AMBIGUOUS_INPUT prior_gifts[0].date
+empty ledger, no confirm: MISSING_INPUT gifts

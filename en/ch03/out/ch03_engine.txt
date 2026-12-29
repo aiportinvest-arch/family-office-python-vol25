@@ -1,0 +1,11 @@
+base input        : base monthly 2,606.80
+add salary        : UNKNOWN RULE_GAP <- input guard: wage and other income
+add pet           : base monthly 2,606.80 ignored ['household.pet']
+negative savings  : UNKNOWN CONTRADICTORY_INPUT <- item cash has a negative amount
+illiquid savings  : UNKNOWN MISSING_INPUT <- no liquid asset
+remove birth year : UNKNOWN MISSING_INPUT <- neither low nor high can be computed
+remove low case   : UNKNOWN MISSING_INPUT <- scenario names are not exactly {low, base, high}
+add state tax key : UNKNOWN RULE_GAP <- input guard: state income tax
+Add a 400,000 home, value change blank: base monthly 2,606.80
+   flags: ['ASSUMPTION_ILLIQUID_FLAT_REAL', 'ASSUMPTION_NET_WORTH_REFERENCE_ONLY']
+guard returns: ask back ['wage and other income'] / format errors [] / ignored ['household.pet']

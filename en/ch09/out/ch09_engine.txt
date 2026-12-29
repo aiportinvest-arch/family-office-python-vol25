@@ -1,0 +1,11 @@
+match_flat: 70 comparisons agree
+Banned-word list matches: True
+
+Example 5.1% · -15.3%: range ['GL-M1'] other currency ['KR-M1', 'KR-M2', 'KR-M3']
+  flag None · banned words hit []
+Fall down to -25%: range ['GL-M1', 'GL-M2', 'GL-M3'] other currency ['KR-M1', 'KR-M2', 'KR-M3', 'KR-M4']
+  flag None · banned words hit []
+High target 27.2%: range [] other currency []
+  flag OVER_RANGE · banned words hit []
+KRW 5.1% · -15.3%: range ['KR-M1', 'KR-M2', 'KR-M3'] other currency ['GL-M1']
+  flag None · banned words hit []

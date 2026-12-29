@@ -1,0 +1,15 @@
+Low 1%: closed form 2,580.88  no borrowing 2,580.88  binding age 94
+   target 2,200: lasts  lowest balance 32,786
+   target 2,600: runs out at 88  lowest balance -7,983
+   target 3,000: runs out at 69  lowest balance -174,950
+Base 3%: closed form 2,606.80  no borrowing 2,606.80  binding age 94
+   target 2,200: lasts  lowest balance 33,958
+   target 2,600: lasts  lowest balance 3,883
+   target 3,000: runs out at 69  lowest balance -224,479
+High 5%: closed form 2,636.45  no borrowing 2,636.45  binding age 94
+   target 2,200: lasts  lowest balance 35,130
+   target 2,600: lasts  lowest balance 25,290
+   target 3,000: runs out at 69  lowest balance -289,850
+required return 2,200: real -54.9%, nominal -53.8%
+required return 2,600: real 2.5%, nominal 5.1%
+required return 3,000: real 24.1%, nominal 27.2%

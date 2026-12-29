@@ -1,0 +1,17 @@
+taxable value: 19.0000 eok
+deductions: 15.0000 eok
+tax base: 4.0000 eok
+computed tax: 0.7000 eok
+filing credit: 0.0210 eok
+tax payable: 0.6790 eok
+
+spouse: statutory share 0.4286 -> 8.14 eok
+c1: statutory share 0.2857 -> 5.43 eok
+c2: statutory share 0.2857 -> 5.43 eok
+
+spouse 10 eok (screen example): deductions 15.00 eok · tax 6,790 man KRW
+spouse statutory share: deductions 13.14 eok · tax 11,224 man KRW
+spouse under 5 eok: deductions 10.00 eok · tax 20,370 man KRW
+net financial assets 9 eok: deductions 16.80 eok · tax 3,298 man KRW
+filed after 7 months: deductions 15.00 eok · tax 7,000 man KRW
+cap formula A=19 eok: deductions 13.14 eok · tax 11,224 man KRW

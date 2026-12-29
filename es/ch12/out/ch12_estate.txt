@@ -1,0 +1,17 @@
+valor gravable: 19.0000 eok
+deducciones: 15.0000 eok
+base gravable: 4.0000 eok
+impuesto calculado: 0.7000 eok
+crédito por declarar: 0.0210 eok
+impuesto a pagar: 0.6790 eok
+
+spouse: cuota legal 0.4286 -> 8.14 eok
+c1: cuota legal 0.2857 -> 5.43 eok
+c2: cuota legal 0.2857 -> 5.43 eok
+
+cónyuge 10 eok (ejemplo): deducciones 15.00 eok · impuesto 6,790 man KRW
+cónyuge con cuota legal: deducciones 13.14 eok · impuesto 11,224 man KRW
+cónyuge bajo 5 eok: deducciones 10.00 eok · impuesto 20,370 man KRW
+financiero neto 9 eok: deducciones 16.80 eok · impuesto 3,298 man KRW
+declarado en el mes 7: deducciones 15.00 eok · impuesto 7,000 man KRW
+fórmula del tope A=19 eok: deducciones 13.14 eok · impuesto 11,224 man KRW

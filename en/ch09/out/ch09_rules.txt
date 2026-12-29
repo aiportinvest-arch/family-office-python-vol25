@@ -1,0 +1,9 @@
+banned ['recommend'] <- There is no ranking and no recommendation.
+banned [] <- This is a commonly discussed type.
+banned ['sign up', 'please do'] <- Sign up now
+banned ['please do'] <- Please check the contract terms
+
+Base 5.1% · fall 15.3%: range ['M2'] other ['K2'] reference ['R1-X'] not judged [] flag None
+High target 27.2%: range [] other [] reference [] not judged [] flag OVER_RANGE
+Fall up to 40%: range ['M2', 'M3'] other ['K2'] reference ['R1-X'] not judged [] flag None
+Fall 40% · retirement acct: range ['M2'] other ['K2'] reference [] not judged ['R1-X'] flag None

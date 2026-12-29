@@ -1,0 +1,10 @@
+m1: activos 20.00 deudas 1.00 neto 19.00
+m2: activos 2.00 deudas 0.00 neto 2.00
+real_estate: 9.00 (41%)
+cash: 5.50 (25%)
+financial: 5.00 (23%)
+retirement_account: 2.50 (11%)
+activos del hogar 22.00 · neto 21.00
+
+vivienda en copropiedad: {'m1': 15.5, 'm2': 6.5}
+más 3 eok en acciones de empresa: activos 20.00 · referencia 3.00

@@ -1,0 +1,11 @@
+libro: suma de 10 años 4,000 man · deducción libre 3,000 man KRW
+igual  1 eok adulto: KRW 4,850,000
+igual  1 eok menor: KRW 7,760,000
+igual  1 eok salta generación: KRW 6,305,000
+igual  1 eok declarado tarde: KRW 5,000,000
+igual  4 mil man sumados a lo previo: KRW 1,940,000
+
+donación en 2025: NOT_IMPLEMENTED fecha de vigencia de la reforma
+donaciones previas vacías: MISSING_INPUT prior_gifts
+exactamente 10 años antes: AMBIGUOUS_INPUT prior_gifts[0].date
+libro vacío sin confirmar: MISSING_INPUT gifts

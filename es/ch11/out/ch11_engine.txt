@@ -1,0 +1,13 @@
+sumas por propietario iguales · neto del hogar (eok) 21.0
+códigos de supuesto: ['ASSUMPTION_ASSET_VALUES_AS_INPUT']
+copropiedad: ['ASSUMPTION_JOINT_OWNER_EQUAL_SPLIT']
+propietario en blanco: MISSING_INPUT ('assets[0].owner',)
+copropiedad con 1 miembro: CONFLICT
+
+valores derivados del paquete del hogar:
+  spouse_alive = True
+  child_count = 2
+  gross_estate_krw = 20 eok
+  debts_funeral_krw = 1 eok
+  decedent_resident_kr = True
+impuesto sucesorio KRW 67900000 · parcial False

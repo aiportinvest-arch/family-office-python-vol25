@@ -1,0 +1,17 @@
+Unconfirmed, with blanks : error 3, warn 3, usable False
+    a1:L010, p1:L008, p1:L010, a2:L001, a2:L002, a2:L010
+All filled, unconfirmed  : error 0, warn 2, usable True
+    a1:L010, p1:L010
+Confirmed field by field : error 0, warn 0, usable True
+    no check fired
+
+voice 0.84 -> blank and ask again
+voice 0.85 -> keep value
+voice 0.89 -> keep value
+voice 0.9 -> keep value
+voice None -> blank and ask again
+document 0.84 -> blank and ask again
+document 0.85 -> blank and ask again
+document 0.89 -> blank and ask again
+document 0.9 -> keep value
+document None -> blank and ask again

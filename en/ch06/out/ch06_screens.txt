@@ -1,0 +1,8 @@
+Files loaded: 38 / 38
+Expert screen only: ['pc_en_1.js']
+Simple screen only: ['en_1.js']
+Tabs: 9 same
+<body data-sc="base"> / <body data-sc="base" class="mx">
+body.mx lines in pc.css: 19, of which hiding: 7
+en_1.js: min-width 1024px moves to pc_en.html
+pc_en_1.js: max-width 1023px moves to en.html

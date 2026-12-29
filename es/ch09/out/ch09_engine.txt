@@ -1,0 +1,11 @@
+match_flat: coinciden 70 comparaciones
+La lista de palabras coincide: True
+
+Ejemplo 5.1% · -15.3%: rango ['GL-M1'] otra moneda ['KR-M1', 'KR-M2', 'KR-M3']
+  marca None · palabras prohibidas []
+Caída hasta -25%: rango ['GL-M1', 'GL-M2', 'GL-M3'] otra moneda ['KR-M1', 'KR-M2', 'KR-M3', 'KR-M4']
+  marca None · palabras prohibidas []
+Objetivo alto 27.2%: rango [] otra moneda []
+  marca OVER_RANGE · palabras prohibidas []
+KRW 5.1% · -15.3%: rango ['KR-M1', 'KR-M2', 'KR-M3'] otra moneda ['GL-M1']
+  marca None · palabras prohibidas []

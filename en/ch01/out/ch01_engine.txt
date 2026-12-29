@@ -1,0 +1,10 @@
+canonical equal: True {"a":"é","b":2}
+one made-up rule: e3c6525212a7607c / rewritten code: e3c6525212a7607c
+engine version: 1.14.1
+registered rules: 135
+by jurisdiction: {'KR': 65, 'US': 43, 'XB': 1, 'XX': 26}
+by status: {'partly': 60, 'unverified': 75}
+ruleset hash: 8d1f00099fa6f8d1
+unknown rule ID: RULE_GAP / value unknown? True
+100 + Unknown -> TypeError: UNKNOWN cannot be used as a number
+bool(Unknown) -> False

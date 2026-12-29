@@ -1,0 +1,10 @@
+coincide  impuesto, ciudadano con $4,000,000: $0
+coincide  impuesto, no residente con $400,000: $108,800
+coincide  crédito restante (previo 0): $5,927,320
+coincide  crédito restante (previo 31,000): $5,918,400
+coincide  monto excluido §121: $380,000
+
+Tabla del historial: exclusión básica usada $112,000 · crédito restante $5,918,400
+muerte en 2027: NOT_IMPLEMENTED
+estatus en blanco: MISSING_INPUT
+donación en 2023: NOT_IMPLEMENTED

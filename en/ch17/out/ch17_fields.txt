@@ -1,0 +1,9 @@
+Member: 6 fields, identifying none, free text none
+Item: 19 fields, identifying none, free text ['note']
+Member fields: member_id, birth_year, birth_date, residence_country, citizenship, tax_residency
+name at the top of a calc request: rejected (unknown_field)
+phone at the top of the ledger: rejected (unknown_field)
+name inside a member: accepted
+email in a narrative request: rejected (unknown_field)
+8001-character narrative: rejected (string_too_long)
+attachment kind=document: rejected (bad_attachment)

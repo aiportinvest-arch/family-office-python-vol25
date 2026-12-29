@@ -1,0 +1,17 @@
+Sin confirmar, con vacíos  : error 3, warn 3, calculable False
+    a1:L010, p1:L008, p1:L010, a2:L001, a2:L002, a2:L010
+Todo lleno, sin confirmar  : error 0, warn 2, calculable True
+    a1:L010, p1:L010
+Confirmado campo por campo : error 0, warn 0, calculable True
+    ningún control activado
+
+voice 0.84 -> vaciar y preguntar
+voice 0.85 -> conservar
+voice 0.89 -> conservar
+voice 0.9 -> conservar
+voice None -> vaciar y preguntar
+document 0.84 -> vaciar y preguntar
+document 0.85 -> vaciar y preguntar
+document 0.89 -> vaciar y preguntar
+document 0.9 -> conservar
+document None -> vaciar y preguntar

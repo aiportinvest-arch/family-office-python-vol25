@@ -1,0 +1,9 @@
+ko: table 0 lines · __t(my result) = (Korean source)
+    missing sentence = (Korean source)
+en: table 389 lines · __t(my result) = My result
+    missing sentence = (Korean source)
+es: table 389 lines · __t(my result) = Mi resultado
+    missing sentence = (Korean source)
+extra English-keyed lines the Spanish screen reads: 536
+missing-sentence check: True
+keys only in English: 0 · only in Spanish: 0

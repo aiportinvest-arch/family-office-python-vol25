@@ -1,0 +1,13 @@
+assumptions off: MISSING_INPUT ['debts_funeral_krw']
+assumptions on: filled ['report_months', 'debts_funeral_krw']
+  also listed ['law_as_of', 'ASSUMPTION_KR_ESTATE_SURCHARGE_DENOMINATOR_ESTATE_PLUS_HEIR_GIFTS']
+  pay KRW 86,330,000 · floor True
+match  screen inputs: KRW 67,900,000 · not included 7
+match  foreign tax 3,000: KRW 50,925,000 · not included 6
+only foreign tax: MISSING_INPUT ['foreign_estate_tax_krw', 'foreign_taxable_base_krw']
+
+registry assumptions-1018-1 · standard assumptions 3
+never filled: official-price ratio, average holding period, estimated cost, average expenses, debts and family
+
+funeral cost left blank: filled 2 · pay KRW 86,330,000
+funeral cost sent as 0: filled 1 · pay KRW 87,300,000

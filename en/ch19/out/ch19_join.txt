@@ -1,0 +1,11 @@
+g.sent screens=['*', 'f_easy']
+    question=Is it sent?
+    answer=Typed values are not sent out. Do not write names or numbers.
+f_easy.about screens=['f_easy']
+    question=What is this screen (Easy view)?
+    answer=Typed values are not sent out.
+same as the rewritten answers: True
+Spanish line left blank: stops - fact p2: missing language ['es']
+missing fact line referenced: stops - qa g.sent: no such fact 'p9'
+same question id twice: stops - duplicate question id g.sent
+fact that contradicts the site: passes

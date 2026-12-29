@@ -1,0 +1,18 @@
+Unconfirmed, with blanks : error 3, warn 3, usable False
+    a1:L010, p1:L008, p1:L010, a2:L001, a2:L002, a2:L010
+All filled, unconfirmed  : error 0, warn 2, usable True
+    a1:L010, p1:L010
+Confirmed field by field : error 0, warn 0, usable True
+    no check fired
+Question for the first issue: Please check that this value is right
+
+voice 0.84 -> blank and ask again / confirm one by one True
+voice 0.85 -> keep value / confirm one by one True
+voice 0.89 -> keep value / confirm one by one True
+voice 0.9 -> keep value / confirm one by one True
+voice None -> blank and ask again / confirm one by one True
+document 0.84 -> blank and ask again / confirm one by one True
+document 0.85 -> blank and ask again / confirm one by one True
+document 0.89 -> blank and ask again / confirm one by one True
+document 0.9 -> keep value / confirm one by one True
+document None -> blank and ask again / confirm one by one True

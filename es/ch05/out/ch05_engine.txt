@@ -1,0 +1,10 @@
+6×7 celdas comparadas, mayor diferencia $0.000000
+celda de lo ingresado: {'ix': 3, 'iy': 4}
+columna 3%   sin endeudarse / promedio de por vida
+  55 años       691 / 1,721
+  58 años       883 / 1,932
+  60 años     1,104 / 2,095
+  62 años     1,502 / 2,280
+  65 años     2,607 / 2,607
+  68 años     2,875 / 2,875
+26×25 celdas: OUT_OF_SCOPE | una tabla 26×25 supera el límite de celdas (625)

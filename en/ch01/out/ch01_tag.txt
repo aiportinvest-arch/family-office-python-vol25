@@ -1,0 +1,10 @@
+Same hash for two dicts, keys reordered: True
+First ruleset hash      : 7f545a3cda62468d
+After changing one text : e627665438eb481a
+After changing it back  : 7f545a3cda62468d
+missing field: none -> verified
+missing field: test_case_ids -> partly
+missing field: reviewer -> partly
+missing field: source_urls -> partly
+nothing at all -> unverified
+only reviewer and tests -> unverified

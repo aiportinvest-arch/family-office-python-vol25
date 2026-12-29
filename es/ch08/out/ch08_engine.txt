@@ -1,0 +1,9 @@
+low  fin con objetivo  160,574 | fin sostenible 0.00 | dif. menos de 1 centavo
+base fin con objetivo    3,999 | fin sostenible 0.00 | dif. menos de 1 centavo
+high fin con objetivo -304,342 | fin sostenible 0.00 | dif. menos de 1 centavo
+Las huellas coinciden: True
+Sin tocar: []
+Contenido editado: [(1, 'HASH_MISMATCH')]
+Hash anterior editado: [(2, 'PREV_MISMATCH'), (2, 'HASH_MISMATCH')]
+Falsificada y rehecha: []
+Archivos core que llaman a hash/cadena: ['ocio.py']

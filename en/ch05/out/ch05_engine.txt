@@ -1,0 +1,10 @@
+6×7 cells compared, largest difference $0.000000
+cell of the current input: {'ix': 3, 'iy': 4}
+3% column   no borrowing / lifetime average
+  age 55       691 / 1,721
+  age 58       883 / 1,932
+  age 60     1,104 / 2,095
+  age 62     1,502 / 2,280
+  age 65     2,607 / 2,607
+  age 68     2,875 / 2,875
+26×25 cells: OUT_OF_SCOPE | a 26×25 grid exceeds the cell limit (625)

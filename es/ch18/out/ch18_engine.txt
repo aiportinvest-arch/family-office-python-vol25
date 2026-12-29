@@ -1,0 +1,16 @@
+ko: impuesto 2,000,000 · cadenas con coreano 14 · mismo impuesto que ko True
+    código de tratado entre lo excluido: NOT_INCLUDED_US_TREATY
+    texts[0]: (frase en coreano)
+en: impuesto 2,000,000 · cadenas con coreano 0 · mismo impuesto que ko True
+    código de tratado entre lo excluido: NOT_INCLUDED_US_FOREIGN_TREATY_AND_TAXES
+    texts[0]: This is a calculation based on the assumptio…
+es: impuesto 2,000,000 · cadenas con coreano 0 · mismo impuesto que ko True
+    código de tratado entre lo excluido: NOT_INCLUDED_US_FOREIGN_TREATY_AND_TAXES
+    texts[0]: Este es un cálculo basado en los supuestos q…
+consultas envueltas para el idioma: 10 de 34
+us_estate_tax_federal, sin datos, lang=en:
+  'year is required (year of death or gift)'
+kr_estate_tax, sin datos, lang=en:
+  'death_date ??' (en parte en coreano)
+kr_pension_income_tax, sin datos, lang=en:
+  'private_pension_taxable_krw ??' (en parte en coreano)

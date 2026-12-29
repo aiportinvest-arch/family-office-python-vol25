@@ -1,0 +1,14 @@
+'live 30 days'
+  -> 'Live 30 days' (same)
+'required input missing'
+  -> 'Required inputs missing: death_date' (same)
+'a.present is true|false'
+  -> 'a.present must be true or false' (same)
+'no death_date'
+  -> 'death_date is required' (same)
+'a newly added notice'
+  -> None (same)
+check: 5/5 same
+engine tables: 104 sentences, 40 regexes
+narrow first: Required inputs missing: death_date <ko>
+broad first: <ko> <ko> <ko>: death_date is required

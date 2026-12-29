@@ -1,0 +1,11 @@
+preguntas: 37 (descripciones de pantalla: 6), actualizado 2026-10-17, estado draft
+f_home       pantalla 12 · primera lista 12 · otras 25
+f_easy       pantalla 31 · primera lista 31 · otras  6
+f_expert     pantalla 20 · primera lista 20 · otras 17
+f_solutions  pantalla  5 · primera lista  6 · otras 31
+f_report     pantalla  3 · primera lista  6 · otras 31
+f_privacy    pantalla  4 · primera lista  6 · otras 31
+búsqueda 'pensión': 15 resultados (en la pregunta 3, solo en la respuesta 12)
+frases distintas en las respuestas: 110; compartidas por dos o más: 39
+texto del panel: (5, 4 o 3% según la edad, con impuesto local incluido)
+tasas del motor: 65 años: 5.5% · 75 años: 4.4% · 85 años: 3.3%

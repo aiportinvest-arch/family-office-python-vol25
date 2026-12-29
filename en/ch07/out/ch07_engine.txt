@@ -1,0 +1,16 @@
+Tab 4 table, nine rows match monthly rebuild: [1760.42, 1885.42, 2013.89]
+Claim month 2038-07 reduced 59 months
+Spending run, claim 62: pension 21,000/yr, no-borrow monthly 2,100.86
+Spending run, claim 67: pension 30,000/yr, no-borrow monthly 2,606.80
+Spending run, claim 70: pension 37,200/yr, no-borrow monthly 1,501.63
+Taxable SS: all four cases match
+MISSING_INPUT    -> MISSING_INPUT        user
+AMBIGUOUS_INPUT  -> AMBIGUOUS_INPUT      user
+CONFLICT         -> CONTRADICTORY_INPUT  user
+OUT_OF_SCOPE     -> OUT_OF_SCOPE         engine
+NOT_IMPLEMENTED  -> RULE_GAP             engine
+RULE_UNVERIFIED  -> STALE_RULE_BUNDLE    engine
+US.SS.EARLY_REDUCTION            partly
+US.TAX.SS_TAXATION               unverified
+KR.NPS.DEFERRAL                  partly
+CORE.CASHFLOW.SPENDING_RANGE.v1  unverified

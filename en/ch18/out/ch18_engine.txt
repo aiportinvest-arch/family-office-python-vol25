@@ -1,0 +1,16 @@
+ko: tax 2,000,000 · strings with Korean 14 · same tax as ko True
+    treaty code among the excluded: NOT_INCLUDED_US_TREATY
+    texts[0]: (a Korean sentence)
+en: tax 2,000,000 · strings with Korean 0 · same tax as ko True
+    treaty code among the excluded: NOT_INCLUDED_US_FOREIGN_TREATY_AND_TAXES
+    texts[0]: This is a calculation based on the assumptio…
+es: tax 2,000,000 · strings with Korean 0 · same tax as ko True
+    treaty code among the excluded: NOT_INCLUDED_US_FOREIGN_TREATY_AND_TAXES
+    texts[0]: Este es un cálculo basado en los supuestos q…
+queries wrapped for language: 10 of 34
+us_estate_tax_federal, empty input, lang=en:
+  'year is required (year of death or gift)'
+kr_estate_tax, empty input, lang=en:
+  'death_date <ko>' (partly Korean)
+kr_pension_income_tax, empty input, lang=en:
+  'private_pension_taxable_krw <ko>' (partly Korean)

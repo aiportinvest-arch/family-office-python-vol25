@@ -1,0 +1,11 @@
+g.sent pantallas=['*', 'f_easy']
+    pregunta=¿Se envía?
+    respuesta=Los valores escritos no salen. No escriba nombres ni números.
+f_easy.about pantallas=['f_easy']
+    pregunta=¿Qué es esta pantalla (Vista fácil)?
+    respuesta=Los valores escritos no salen.
+igual que las respuestas reescritas: True
+línea en español en blanco: se detiene - fact p2: falta un idioma ['es']
+línea de hechos inexistente: se detiene - qa g.sent: fact inexistente 'p9'
+mismo id de pregunta dos veces: se detiene - id de pregunta repetido g.sent
+hecho que contradice el sitio: pasa

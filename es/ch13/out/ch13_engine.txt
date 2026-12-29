@@ -1,0 +1,12 @@
+igual  impuesto predial 4 eok: KRW 172,000
+igual  impuesto predial 10 eok: KRW 1,170,000
+igual  impuesto integral 15 eok: KRW 300,000
+igual  impuesto a la ganancia 15 eok: KRW 4,365,000
+igual  impuesto a la ganancia 20 eok: KRW 25,685,000
+igual  2 viviendas temporal: KRW 18,666,400
+igual  2 viviendas no temporal: KRW 64,000,000
+
+venta en 2027: NOT_IMPLEMENTED
+venta en el aniversario: AMBIGUOUS_INPUT
+predial del año 2027: NOT_IMPLEMENTED
+casa donada en zona regulada: NOT_IMPLEMENTED

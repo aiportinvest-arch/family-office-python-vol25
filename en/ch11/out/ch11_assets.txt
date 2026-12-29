@@ -1,0 +1,10 @@
+m1: assets 20.00 debts 1.00 net 19.00
+m2: assets 2.00 debts 0.00 net 2.00
+real_estate: 9.00 (41%)
+cash: 5.50 (25%)
+financial: 5.00 (23%)
+retirement_account: 2.50 (11%)
+household assets 22.00 · net worth 21.00
+
+home owned jointly: {'m1': 15.5, 'm2': 6.5}
+add 3 eok of company shares: assets 20.00 · reference 3.00

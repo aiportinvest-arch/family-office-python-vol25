@@ -1,0 +1,13 @@
+Table tax on the $15,000,000 basic exclusion (applicable credit): $5,945,800
+Estate $4,000,000: tentative tax $1,545,800 · tax $0
+Nonresident $400,000: tax $108,800
+2026 gift of $100,000, no earlier gifts:
+  taxable $81,000 · credit used $18,480 · left $5,927,320
+2026 gift of $100,000, with 31,000 taxable from 2025:
+  taxable $81,000 · credit used $21,180 · left $5,918,400
+§121 gain $380,000, joint: excluded $380,000
+§121 gain $620,000, joint: gain left $120,000
+Estate $15,000,000: tax $0
+Estate $15,100,000: tax $40,000
+Estate $20,000,000: tax $2,000,000
+Estate $15,000,000 + taxable gifts $112,000: tax $44,800

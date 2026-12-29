@@ -1,0 +1,13 @@
+spouse 10 eok: base 4.00 eok · tax 6,790 man · floor True
+statutory shares: base 5.86 eok · tax 11,224 man · floor True
+net financial 9 eok: base 2.20 eok · tax 3,298 man · floor True
+filed in month 7: base 4.00 eok · tax 7,000 man · floor True
+A=19 eok: base 5.86 eok · tax 11,224 man · floor False
+
+spouse: share 8.14 eok · allocated tax 0 man KRW
+c1: share 5.43 eok · allocated tax 5,612 man KRW
+c2: share 5.43 eok · allocated tax 5,612 man KRW
+
+prior gifts blank: MISSING_INPUT ['prior_gifts', 'prior_gifts_none_confirmed']
+death in 2025: NOT_IMPLEMENTED ['effective date of the amending provisions']
+spouse amount blank: MISSING_INPUT ['spouse_actual_inheritance_krw']

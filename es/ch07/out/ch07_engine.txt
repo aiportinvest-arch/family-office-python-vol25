@@ -1,0 +1,16 @@
+Tabla ④, nueve filas iguales a la regla mensual: [1760.42, 1885.42, 2013.89]
+Mes de cobro 2038-07 reducción 59 meses
+Gasto, cobro a 62: pensión 21,000/año, mensual sin deuda 2,100.86
+Gasto, cobro a 67: pensión 30,000/año, mensual sin deuda 2,606.80
+Gasto, cobro a 70: pensión 37,200/año, mensual sin deuda 1,501.63
+SS tributable: los cuatro casos coinciden
+MISSING_INPUT    -> MISSING_INPUT        user
+AMBIGUOUS_INPUT  -> AMBIGUOUS_INPUT      user
+CONFLICT         -> CONTRADICTORY_INPUT  user
+OUT_OF_SCOPE     -> OUT_OF_SCOPE         engine
+NOT_IMPLEMENTED  -> RULE_GAP             engine
+RULE_UNVERIFIED  -> STALE_RULE_BUNDLE    engine
+US.SS.EARLY_REDUCTION            partly
+US.TAX.SS_TAXATION               unverified
+KR.NPS.DEFERRAL                  partly
+CORE.CASHFLOW.SPENDING_RANGE.v1  unverified

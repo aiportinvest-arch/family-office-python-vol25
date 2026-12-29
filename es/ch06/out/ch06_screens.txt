@@ -1,0 +1,8 @@
+Archivos cargados: 40 / 40
+Solo en la experta: ['pc_es_1.js', 'pc_es_2.js']
+Solo en la sencilla: ['es_1.js', 'es_2.js']
+Pestañas: 9 iguales
+<body data-sc="base"> / <body data-sc="base" class="mx">
+Líneas body.mx en pc.css: 19; que ocultan: 7
+es_2.js: min-width 1024px pasa a pc_es.html
+pc_es_2.js: max-width 1023px pasa a es.html

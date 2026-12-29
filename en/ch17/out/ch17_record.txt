@@ -1,0 +1,12 @@
+opt-in False: file kinds ['obs']
+  recorded fields: day, fields, format_error, hour, lang, latency_ms, narr_len, narr_sha, postcheck, questions, sid, status, type
+  fields: [{'key': 'member.birth_year', 'ai': 'filled'}, {'key': 'cash.amount', 'ai': 'filled'}]
+  is the amount 100000000 in a file: False
+opt-in True: file kinds ['narr', 'obs']
+  recorded fields: day, fields, format_error, hour, lang, latency_ms, narr_len, narr_sha, postcheck, questions, sid, status, type
+  fields: [{'key': 'member.birth_year', 'ai': 'filled'}, {'key': 'cash.amount', 'ai': 'filled'}]
+  kept text: Phone [MASK:phone], deposits KRW 100 million
+  is the amount 100000000 in a file: False
+usage file fields: ['date', 'household_runs'] value: 2
+16-digit hash recovered at candidate 1235:
+  'Phone 010-0000-1234, deposits KRW 100 million'

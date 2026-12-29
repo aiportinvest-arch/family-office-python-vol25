@@ -1,0 +1,11 @@
+entrada base       : base mensual 2,606.80
+añadir salary      : UNKNOWN RULE_GAP <- guardián: sueldo y otros ingresos
+añadir pet         : base mensual 2,606.80 ignorado ['household.pet']
+ahorro negativo    : UNKNOWN CONTRADICTORY_INPUT <- la partida cash tiene importe negativo
+ahorro no líquido  : UNKNOWN MISSING_INPUT <- sin activo líquido
+quitar birth_year  : UNKNOWN MISSING_INPUT <- no se puede calcular ni low ni high
+quitar caso bajo   : UNKNOWN MISSING_INPUT <- los escenarios no son exactamente {low, base, high}
+añadir imp. estatal: UNKNOWN RULE_GAP <- guardián: impuesto estatal
+Añadir casa de 400,000, sin cambio de valor: base mensual 2,606.80
+   marcas: ['ASSUMPTION_ILLIQUID_FLAT_REAL', 'ASSUMPTION_NET_WORTH_REFERENCE_ONLY']
+el guardián devuelve: preguntar ['sueldo y otros ingresos'] / errores de formato [] / ignorado ['household.pet']

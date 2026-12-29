@@ -1,0 +1,12 @@
+consentimiento False: tipos de archivo ['obs']
+  campos registrados: day, fields, format_error, hour, lang, latency_ms, narr_len, narr_sha, postcheck, questions, sid, status, type
+  fields: [{'key': 'member.birth_year', 'ai': 'filled'}, {'key': 'cash.amount', 'ai': 'filled'}]
+  ¿está el monto 100000000 en algún archivo? False
+consentimiento True: tipos de archivo ['narr', 'obs']
+  campos registrados: day, fields, format_error, hour, lang, latency_ms, narr_len, narr_sha, postcheck, questions, sid, status, type
+  fields: [{'key': 'member.birth_year', 'ai': 'filled'}, {'key': 'cash.amount', 'ai': 'filled'}]
+  texto guardado: Teléfono [MASK:phone], depósitos KRW 100 millones
+  ¿está el monto 100000000 en algún archivo? False
+archivo de uso: ['date', 'household_runs'] valor: 2
+hash de 16 dígitos recuperado en el intento 1235:
+  'Teléfono 010-0000-1234, depósitos KRW 100 millones'

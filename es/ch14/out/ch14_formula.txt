@@ -1,0 +1,9 @@
+fecha última donación: después de 2015-03-01 · usado 5,000 man · libre 0 man KRW
+al 2026-10-17: después de 2016-10-17 · usado 2,000 man · libre 3,000 man KRW
+
+primeros 4 mil man (tras 3 mil): base 2,000 · imp. 200.0 · previo 0.0 · pago 194.00 man
+luego 1 mil man: base 3,000 · imp. 300.0 · previo 194.0 · pago 102.82 man
+1 eok, adulto: base 5,000 · imp. 500.0 · previo 0.0 · pago 485.00 man
+1 eok, menor: base 8,000 · imp. 800.0 · previo 0.0 · pago 776.00 man
+1 eok, salta una generación: base 5,000 · imp. 500.0 · previo 0.0 · pago 630.50 man
+1 eok, declarado tarde: base 5,000 · imp. 500.0 · previo 0.0 · pago 500.00 man

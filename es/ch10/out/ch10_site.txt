@@ -1,0 +1,6 @@
+La cotización coincide: 6.60% ($6,600 / yr) / age 86 / age 94
+Sin tasa de descuento: enter a discount rate
+Sin pago mensual: Enter premium and monthly payout for E1–E4.
+fam_fresh.js 2026-10-19: Fuente al día / Fuente al día / Fuente al día
+fam_fresh.js 2026-11-02: Desactualizado / Fuente al día / Fuente al día
+fam_fresh.js 2026-12-24: Desactualizado / Desactualizado / Fuente al día

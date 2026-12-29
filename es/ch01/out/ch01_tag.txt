@@ -1,0 +1,10 @@
+Mismo hash con las claves en otro orden: True
+Hash inicial del conjunto : d8e7b02d2d3708c4
+Tras cambiar un texto     : c73570018750aad6
+Tras deshacer el cambio   : d8e7b02d2d3708c4
+campo que falta: ninguno -> verified
+campo que falta: test_case_ids -> partly
+campo que falta: reviewer -> partly
+campo que falta: source_urls -> partly
+nada en absoluto -> unverified
+solo revisor y pruebas -> unverified

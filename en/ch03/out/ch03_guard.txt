@@ -1,0 +1,8 @@
+base input     : computed
+add salary     : UNKNOWN (ask back) ['wage and other income']
+add children   : UNKNOWN (ask back) ['dependents']
+add pet        : computed + INPUT_IGNORED ['household.pet']
+salary and pet : UNKNOWN (ask back) ['wage and other income']
+error sentence 'item a1 amount is negative' -> CONTRADICTORY_INPUT
+error sentence 'no liquid asset' -> MISSING_INPUT
+error sentence 'wrong scenario name' -> RULE_GAP

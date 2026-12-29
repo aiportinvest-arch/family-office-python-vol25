@@ -1,0 +1,7 @@
+buffer    lines data,explain lit deposits, tbills
+return    lines data         lit notes_bonds, tips, funds_etfs
+drawdown  lines data         lit notes_bonds, funds_etfs
+spending  lines data         lit tips
+income    lines explain      lit income_annuity
+health    lines explain      lit medigap, ltc
+11 lines, 7 with public figures

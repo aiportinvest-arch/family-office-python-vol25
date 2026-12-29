@@ -1,0 +1,9 @@
+Member: 6 campos, de identidad ninguno, texto libre ninguno
+Item: 19 campos, de identidad ninguno, texto libre ['note']
+Campos de Member: member_id, birth_year, birth_date, residence_country, citizenship, tax_residency
+name en la raíz de un cálculo: rechazado (unknown_field)
+phone en la raíz del libro: rechazado (unknown_field)
+name dentro de un miembro: aceptado
+email en una solicitud con texto: rechazado (unknown_field)
+texto de 8001 caracteres: rechazado (string_too_long)
+adjunto kind=document: rechazado (bad_attachment)

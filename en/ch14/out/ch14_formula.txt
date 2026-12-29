@@ -1,0 +1,9 @@
+last gift date: after 2015-03-01 · used 5,000 man · left 0 man KRW
+as of 2026-10-17: after 2016-10-17 · used 2,000 man · left 3,000 man KRW
+
+first 4 thousand man (after 3 thousand): base 2,000 · tax 200.0 · prior 0.0 · pay 194.00 man
+then 1 thousand man: base 3,000 · tax 300.0 · prior 194.0 · pay 102.82 man
+1 eok, adult: base 5,000 · tax 500.0 · prior 0.0 · pay 485.00 man
+1 eok, minor: base 8,000 · tax 800.0 · prior 0.0 · pay 776.00 man
+1 eok, skips a generation: base 5,000 · tax 500.0 · prior 0.0 · pay 630.50 man
+1 eok, filed late: base 5,000 · tax 500.0 · prior 0.0 · pay 500.00 man

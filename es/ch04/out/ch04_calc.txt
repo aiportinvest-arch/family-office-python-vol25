@@ -1,0 +1,15 @@
+Bajo 1%: cerrada 2,580.88  sin endeudarse 2,580.88  año que limita: 94
+   objetivo 2,200: dura  saldo mínimo 32,786
+   objetivo 2,600: se agota a los 88  saldo mínimo -7,983
+   objetivo 3,000: se agota a los 69  saldo mínimo -174,950
+Base 3%: cerrada 2,606.80  sin endeudarse 2,606.80  año que limita: 94
+   objetivo 2,200: dura  saldo mínimo 33,958
+   objetivo 2,600: dura  saldo mínimo 3,883
+   objetivo 3,000: se agota a los 69  saldo mínimo -224,479
+Alto 5%: cerrada 2,636.45  sin endeudarse 2,636.45  año que limita: 94
+   objetivo 2,200: dura  saldo mínimo 35,130
+   objetivo 2,600: dura  saldo mínimo 25,290
+   objetivo 3,000: se agota a los 69  saldo mínimo -289,850
+rendimiento 2,200: real -54.9%, nominal -53.8%
+rendimiento 2,600: real 2.5%, nominal 5.1%
+rendimiento 3,000: real 24.1%, nominal 27.2%

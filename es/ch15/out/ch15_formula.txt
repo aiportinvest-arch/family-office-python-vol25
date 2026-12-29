@@ -1,0 +1,8 @@
+supuestos estándar no: 0 llenos, falta primero debts_funeral_krw
+supuestos estándar sí: 2 llenos, falta primero None
+  report_months = 0 (§67①·§69①)
+  debts_funeral_krw = 5,000,000 (Decreto §9②1·2)
+
+sin dato: crédito 0 · pago 6,790.0 man · listado True
+imp. extranjero 3,000: crédito 1,750 · pago 5,092.5 man · listado False
+imp. extranjero 1,000: crédito 1,000 · pago 5,820.0 man · listado False

@@ -1,0 +1,14 @@
+[1] [MASK:name], teléfono [MASK:phone]
+    conteo {'phone': 1, 'name': 1} · igual que la reescritura
+[2] Correo [MASK:email], cuenta [MASK:account]
+    conteo {'email': 1, 'account': 1} · igual que la reescritura
+[3] ID de residente [MASK:id_number], SSN [MASK:id_number]
+    conteo {'id_number': 2} · igual que la reescritura
+[4] Nacido en 1962, depósitos KRW 1,200,000,000, pensión KRW 700,000 al mes
+    conteo ninguno · igual que la reescritura
+[5] Soy Gildong Hong. Depósitos de KRW 100 millones
+    conteo ninguno · igual que la reescritura
+[6] Llámeme al cero uno cero, luego doce treinta y cuatro
+    conteo ninguno · igual que la reescritura
+comparación: 6/6 iguales
+reglas del sitio: 22, tipos: 8

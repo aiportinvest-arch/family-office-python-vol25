@@ -1,0 +1,13 @@
+supuestos estándar no: MISSING_INPUT ['debts_funeral_krw']
+supuestos estándar sí: llenó ['report_months', 'debts_funeral_krw']
+  también en la lista ['law_as_of', 'ASSUMPTION_KR_ESTATE_SURCHARGE_DENOMINATOR_ESTATE_PLUS_HEIR_GIFTS']
+  pago KRW 86,330,000 · mínimo True
+igual  datos de pantalla: KRW 67,900,000 · no incluidos 7
+igual  imp. extranjero 3,000: KRW 50,925,000 · no incluidos 6
+solo impuesto extranjero: MISSING_INPUT ['foreign_estate_tax_krw', 'foreign_taxable_base_krw']
+
+registro assumptions-1018-1 · supuestos estándar 3
+nunca se llenan: razón del precio oficial, años promedio de tenencia, costo estimado, gastos, deudas y familia promedio
+
+gasto funerario en blanco: llenos 2 · pago KRW 86,330,000
+gasto funerario enviado como 0: llenos 1 · pago KRW 87,300,000

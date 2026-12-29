@@ -1,0 +1,8 @@
+standard assumptions off: 0 filled, first missing debts_funeral_krw
+standard assumptions on: 2 filled, first missing None
+  report_months = 0 (§67①·§69①)
+  debts_funeral_krw = 5,000,000 (Decree §9②1·2)
+
+no entry: credit 0 · pay 6,790.0 man · listed True
+foreign tax 3,000: credit 1,750 · pay 5,092.5 man · listed False
+foreign tax 1,000: credit 1,000 · pay 5,820.0 man · listed False

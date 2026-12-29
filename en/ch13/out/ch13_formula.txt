@@ -1,0 +1,14 @@
+[screen example] property tax KRW 172,000 · comprehensive KRW 300,000
+[screen example] gains tax KRW 4,365,000
+official value  3 eok -> property tax KRW      99,000
+official value  4 eok -> property tax KRW     172,000
+official value  6 eok -> property tax KRW     348,000
+official value  9 eok -> property tax KRW     787,500
+official value 10 eok -> property tax KRW   1,170,000
+official value 15 eok -> property tax KRW   2,070,000
+sale price 12 eok -> gains tax KRW            0
+sale price 13 eok -> gains tax KRW      588,462
+sale price 15 eok -> gains tax KRW    4,365,000
+sale price 20 eok -> gains tax KRW   25,685,000
+8 eok, 2nd home, adjusted area, temporary 2-home: KRW 18,666,400
+8 eok, 2nd home, adjusted area, no exception: KRW 64,000,000

@@ -1,0 +1,6 @@
+Quote matches: 6.60% ($6,600 / yr) / age 86 / age 94
+Discount rate left blank: enter a discount rate
+Monthly payout left blank: Enter premium and monthly payout for E1–E4.
+fam_fresh.js 2026-10-19: Source up to date / Source up to date / Source up to date
+fam_fresh.js 2026-11-02: Out of date / Source up to date / Source up to date
+fam_fresh.js 2026-12-24: Out of date / Out of date / Source up to date

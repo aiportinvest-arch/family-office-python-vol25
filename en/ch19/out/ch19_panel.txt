@@ -1,0 +1,11 @@
+questions: 37 (screen descriptions: 6), updated 2026-10-17, status draft
+f_home       this screen 12 · first list 12 · other 25
+f_easy       this screen 31 · first list 31 · other  6
+f_expert     this screen 20 · first list 20 · other 17
+f_solutions  this screen  5 · first list  6 · other 31
+f_report     this screen  3 · first list  6 · other 31
+f_privacy    this screen  4 · first list  6 · other 31
+search 'pension': 19 hits (in the question 5, only in the answer 14)
+distinct answer sentences: 93; used by two or more questions: 36
+panel text: (5, 4 or 3% by age, local tax included)
+engine rates: age 65: 5.5% · age 75: 4.4% · age 85: 3.3%

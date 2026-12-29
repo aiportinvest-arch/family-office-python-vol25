@@ -1,0 +1,21 @@
+estado: OK / puntos para revisar: 13
+low: mensual 2,580.88  sin endeudarse 2,580.88  año que limita: 94
+   objetivo 2,200: dura  saldo mínimo 32,786
+   objetivo 2,600: se agota a los 88  saldo mínimo -7,983
+   objetivo 3,000: se agota a los 69  saldo mínimo -174,950
+base: mensual 2,606.80  sin endeudarse 2,606.80  año que limita: 94
+   objetivo 2,200: dura  saldo mínimo 33,958
+   objetivo 2,600: dura  saldo mínimo 3,883
+   objetivo 3,000: se agota a los 69  saldo mínimo -224,479
+high: mensual 2,636.45  sin endeudarse 2,636.45  año que limita: 94
+   objetivo 2,200: dura  saldo mínimo 35,130
+   objetivo 2,600: dura  saldo mínimo 25,290
+   objetivo 3,000: se agota a los 69  saldo mínimo -289,850
+rendimiento necesario, base = lifetime_avg
+   low: real -99.0%, nominal -99.0% (piso)
+   base: real 2.5%, nominal 5.1%
+   high: real 24.1%, nominal 27.2%
+rendimiento necesario, base = no_borrow
+   low: real -54.9%, nominal -53.8%
+   base: real 2.5%, nominal 5.1%
+   high: real 24.1%, nominal 27.2%

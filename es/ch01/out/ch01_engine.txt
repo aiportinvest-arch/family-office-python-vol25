@@ -1,0 +1,10 @@
+canonical igual: True {"a":"é","b":2}
+una regla ficticia: f0f8a31963c3e1ef / código propio: f0f8a31963c3e1ef
+versión del motor: 1.14.1
+reglas registradas: 135
+por jurisdicción: {'KR': 65, 'US': 43, 'XB': 1, 'XX': 26}
+por estado: {'partly': 60, 'unverified': 75}
+hash del conjunto: 8d1f00099fa6f8d1
+ID de regla inexistente: RULE_GAP / ¿valor desconocido? True
+100 + Unknown -> TypeError: UNKNOWN no puede usarse como número
+bool(Unknown) -> False

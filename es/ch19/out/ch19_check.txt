@@ -1,0 +1,21 @@
+1) generar
+escrito ai_facts_family.json 215 bytes
+escrito qa_family.json 717 bytes
+hechos 1 · secciones 0 · preguntas 1
+    código de salida 0
+2) comprobar tal cual
+igual
+    código de salida 0
+3) comprobar tras editar la salida a mano
+distinto: qa_family.json
+    código de salida 1
+4) regenerar y comprobar
+escrito ai_facts_family.json 215 bytes
+escrito qa_family.json 717 bytes
+hechos 1 · secciones 0 · preguntas 1
+    código de salida 0
+igual
+    código de salida 0
+5) editar solo la fuente y comprobar
+distinto: qa_family.json
+    código de salida 1

@@ -1,0 +1,13 @@
+Impuesto de tabla sobre la exclusión básica de $15,000,000 (crédito aplicable): $5,945,800
+Sucesión $4,000,000: impuesto provisional $1,545,800 · impuesto $0
+No residente $400,000: impuesto $108,800
+Donación de $100,000 en 2026, sin donaciones previas:
+  gravable $81,000 · crédito usado $18,480 · queda $5,927,320
+Donación de $100,000 en 2026, con 31,000 gravables de 2025:
+  gravable $81,000 · crédito usado $21,180 · queda $5,918,400
+§121 ganancia $380,000, conjunta: excluido $380,000
+§121 ganancia $620,000, conjunta: queda $120,000
+Sucesión $15,000,000: impuesto $0
+Sucesión $15,100,000: impuesto $40,000
+Sucesión $20,000,000: impuesto $2,000,000
+Sucesión $15,000,000 + donaciones gravables $112,000: impuesto $44,800

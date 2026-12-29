@@ -1,0 +1,14 @@
+'30 días en vivo'
+  -> 'Live 30 days' (igual)
+'falta un dato obligatorio'
+  -> 'Required inputs missing: death_date' (igual)
+'a.present es true|false'
+  -> 'a.present must be true or false' (igual)
+'no hay death_date'
+  -> 'death_date is required' (igual)
+'un aviso recién añadido'
+  -> None (igual)
+comparación: 5/5 iguales
+tablas del motor: 104 frases, 40 regex
+estrecha primero: Required inputs missing: death_date <ko>
+amplia primero: <ko> <ko> <ko>: death_date is required
