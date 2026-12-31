@@ -11,9 +11,9 @@
 | `ch03/` | 3장 가족 은퇴 계획 만들기: 직접 입력의 여섯 칸 | ch03_engine.py, ch03_guard.py |
 | `ch04/` | 4장 결과 읽는 법: 숫자가 뜻하는 것과 뜻하지 않는 것 | ch04_calc.py, ch04_engine.py |
 | `ch05/` | 5장 계획을 바꿔 보기: 한 번에 하나씩 | ch05_engine.py, ch05_grid.py |
-| `ch06/` | 6장 쉬운 화면과 전문가 화면: 같은 탭, 다른 모양 | ch06_engine.py, ch06_replay.py, ch06_screens.py |
+| `ch06/` | 6장 쉬운 화면과 전문가 화면: 같은 탭, 다른 모양 | ch06_engine.py, ch06_replay.py, ch06_screens.py, ch05_grid.py |
 | `ch07/` | 7장 세금·연금 규칙과 근거: 이 숫자를 얼마나 믿을 수 있나 | ch07_claim.py, ch07_engine.py |
-| `ch08/` | 8장 저장하고 나누기: 보고서, 표, 그리고 전문가와 함께 보기 | ch08_engine.py, ch08_export.py |
+| `ch08/` | 8장 저장하고 나누기: 보고서, 표, 그리고 전문가와 함께 보기 | ch08_engine.py, ch08_export.py, ch05_grid.py |
 | `ch09/` | 9장 상품 솔루션 읽는 법: 내 계획에서 상품 ’유형’까지 | ch09_engine.py, ch09_map.py, ch09_rules.py |
 | `ch10/` | 10장 견적 확인과 출처 상태: 숫자를 풀어 보고, 낡지 않게 | ch10_quote.py, ch10_site.py |
 | `ch11/` | 11장 가진 것: 자산 구성과 가구 연결 | ch11_assets.py, ch11_engine.py |

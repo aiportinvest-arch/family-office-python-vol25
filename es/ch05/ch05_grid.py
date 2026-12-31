@@ -45,7 +45,7 @@ RATES = [0.0, 0.01, 0.02, 0.03, 0.04, 0.05, 0.06]
 PRESETS = [("Lo que ingresó actualmente", {}, 2600),
            ("Empezar a gastar 3 años antes", {"start": 62}, 2600),
            ("Ahorros 15% más altos", {"asset": 115000}, 2600),
-           ("En vivo 5 años más", {"end": 100}, 2600),
+           ("Vivir 5 años más", {"end": 100}, 2600),
            ("Choque de gasto del 20%", {}, 3120)]
 
 if __name__ == "__main__":

@@ -7,7 +7,7 @@ full                summary      error (conflict)
 yes                 None         error (format)
 
 Step 1 A(1-tau) = $85,000
-Step 2 binding year = year 29 (age 94)
+Step 2 binding year = year 30 (age 94)
 Step 3 yearly spending = $31,281.61
 Step 4 monthly spending = $2,606.80
 "__import__('os')" -> ValueError: element not allowed: Call

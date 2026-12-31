@@ -63,7 +63,7 @@ if __name__ == "__main__":
         print(f"{str(v):<20}{str(g):<13}{out}")
     atau, bind, year, month = four_steps()
     print(f"\nPaso 1 A(1-tau) = ${atau:,.0f}")
-    print(f"Paso 2 año limitante = año {bind} (edad {65 + bind})")
+    print(f"Paso 2 año limitante = año {bind + 1} (edad {65 + bind})")
     print(f"Paso 3 gasto anual = ${year:,.2f}")
     print(f"Paso 4 gasto mensual = ${month:,.2f}")
     for bad in ("__import__('os')", "A * (1 - tau)"):

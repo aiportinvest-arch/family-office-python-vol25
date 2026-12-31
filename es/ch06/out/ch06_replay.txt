@@ -7,7 +7,7 @@ full                summary      error (conflicto)
 yes                 None         error (formato)
 
 Paso 1 A(1-tau) = $85,000
-Paso 2 año limitante = año 29 (edad 94)
+Paso 2 año limitante = año 30 (edad 94)
 Paso 3 gasto anual = $31,281.61
 Paso 4 gasto mensual = $2,606.80
 "__import__('os')" -> ValueError: elemento no permitido: Call

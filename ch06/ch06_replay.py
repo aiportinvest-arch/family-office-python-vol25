@@ -63,7 +63,7 @@ if __name__ == "__main__":
         print(f"{str(v):<20}{str(g):<13}{out}")
     atau, bind, year, month = four_steps()
     print(f"\n1단계 A(1-tau) = {atau:,.0f}달러")
-    print(f"2단계 지출을 묶는 해 = {bind}번째 (만 {65 + bind}세)")
+    print(f"2단계 지출을 묶는 해 = {bind + 1}번째 (만 {65 + bind}세)")
     print(f"3단계 연 지출 = {year:,.2f}달러")
     print(f"4단계 월 지출 = {month:,.2f}달러")
     for bad in ("__import__('os')", "A * (1 - tau)"):
